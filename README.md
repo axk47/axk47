@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm Abdullah 👋  
 
-<!--
-**axk47/axk47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student focused on AI systems, distributed architectures, and scalable backend development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Technical Focus
+- Large Language Model (LLM) Evaluation  
+- Distributed Systems & Concurrency  
+- Backend APIs & System Reliability  
+- Performance Debugging & Tracing  
+
+---
+
+### 🔹 Tech Stack
+**Languages:** Java, Python, SQL  
+**Frameworks:** FastAPI, React, Next.js  
+**Systems:** OpenTelemetry, Multithreading  
+
+---
+
+### 🔹 Featured Projects
+- **ScholarScout** – Multi-factor ranking system using FastAPI & React  
+- **Distributed File Transfer System** – Concurrent client-server system with tracing  
+- **Code Plagiarism Detection** – AST-based structural similarity engine  
+
+---
+
+📫 Portfolio: https://axk47.github.io/Portfolio/  
+📫 LinkedIn: https://www.linkedin.com/in/abdullah-abdul-khader-034b1125a/
