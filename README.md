@@ -1,65 +1,92 @@
-# Abdullah Abdul Khader
+# Hi, I'm Abdullah 👋  
 
-### Software Engineering | AI Systems | Distributed Architecture | Scalable Backend
+### Software Engineering · AI Systems · Distributed Architecture · Scalable Backend
+
+<p align="left">
+  <a href="https://axk47.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:axk407@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/abdullah-abdul-khader-034b1125a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 👋 About Me
+## 🚀 About Me
 
-Software Engineering student focused on building scalable backend systems, distributed architectures, and AI-driven applications.
+I build backend systems, distributed applications, and AI-driven tools designed for reliability and scale.
 
 Currently working as an **AI Training Specialist**, improving large language model (LLM) reasoning through structured code analysis and reinforcement learning from human feedback (RLHF).
 
-I enjoy working on:
-- Distributed systems & concurrency
-- Backend API design & system architecture
-- Performance debugging & reliability engineering
-- AI model evaluation & infrastructure
+My engineering interests include:
+
+- Distributed systems & concurrency  
+- Scalable backend architecture  
+- Performance debugging & system tracing  
+- AI model evaluation & infrastructure  
 
 ---
 
-## 🛠 Technical Stack
+## ⚙️ Technical Stack
 
-**Languages**  
+### Languages
 `Java` `Python` `SQL` `TypeScript`
 
-**Backend & Systems**  
+### Backend & Systems
 `FastAPI` `REST APIs` `Node.js`  
 `Multithreading` `OpenTelemetry` `Linux`
 
-**Frontend**  
+### Frontend
 `React` `Next.js`
 
-**Tools**  
-`Git` `PostgreSQL` `MySQL`
+### Databases
+`PostgreSQL` `MySQL`
+
+### Tools
+`Git` `GitHub`
 
 ---
 
-## 📌 Featured Projects
+## 📌 Selected Projects
 
 ### 🔹 ScholarScout
-Graph-based academic PC discovery & ranking platform  
-- FastAPI backend  
-- React / Next.js frontend  
-- NetworkX PageRank implementation  
+Graph-based academic PC discovery & ranking platform.
 - Multi-factor scoring algorithm  
+- NetworkX PageRank implementation  
+- FastAPI backend + React frontend  
+- Explainable ranking architecture  
 
 ---
 
 ### 🔹 Distributed File Transfer System
-Concurrent Java-based client-server architecture  
-- Multithreaded file transfers  
-- OpenTelemetry distributed tracing  
-- Latency analysis & fault isolation  
+Concurrent Java-based client-server architecture.
+- Thread-safe file transfer handling  
+- Distributed tracing with OpenTelemetry  
+- Latency monitoring & fault isolation  
 - Performance-focused debugging  
 
 ---
 
-### 🔹 Code Plagiarism Detection System
-Structural similarity engine using Abstract Syntax Trees  
-- AST parsing & analysis  
+### 🔹 Code Plagiarism Detection Engine
+AST-based structural similarity system.
+- Abstract Syntax Tree parsing  
+- Logical equivalence detection  
 - Algorithmic similarity scoring  
-- Designed for academic integrity evaluation  
+- Built for academic integrity evaluation  
+
+---
+
+## 📊 Engineering Philosophy
+
+I prioritize:
+- Clean, maintainable architecture  
+- Practical system-level thinking  
+- Performance-aware design  
+- Writing code that scales and lasts  
 
 ---
 
